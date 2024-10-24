@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>profile {{$profile['id']}}</title>
+</head>
+<body>
+    @include('navbar')
+    <span>{{$profile['id']}}</span>
+    <span>{{$profile['username']}}</span>
+    <span>{{$profile['email']}}</span>
+</body>
+</html>
